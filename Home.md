@@ -1,3 +1,5 @@
+# [August 2016] Process---
+
 # [August 2016] Thread---
 The smallest sequence of programmed instructions that can be managed independently by a scheduler, which is typically part of the operating system. A thread is in most cases a component of a process. Multiple threads can exist within one process and execute concurrently while sharing resources such as memory, while different processes are typically independent and don't share these resources. The threads of a process share its executable code and the values of its variables at any given time. Processes have separate address spaces, whereas threads share their address space. Context switching between threads in the same process is typically faster than context switching between processes.
 
