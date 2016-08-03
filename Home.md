@@ -1,2 +1,2 @@
-# Computing Concepts
+# General Computing
 # Web Communications
