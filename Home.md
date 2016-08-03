@@ -1,2 +1,1 @@
-# General Computing
-# Web Communications
+#
