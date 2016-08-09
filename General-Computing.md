@@ -24,3 +24,6 @@ A system where at any point in time the value of the outputs depends on the valu
 
 # [August 2016] Stateless Protocol
 A communications protocol that treats each transaction as an independent request that is unrelated to any previous request so that communications consists of independent pairs of request and response. A stateless protocol does not require the server to retain session information or status about each communications partner for the duration of multiple requests. Examples include Internet Protocol (IP) and HTTP.
+
+# [August 2016] Stateful Protocol
+In contrast to stateless protocols, requires keeping of the internal state of the server.
