@@ -26,4 +26,4 @@ A system where at any point in time the value of the outputs depends on the valu
 A communications protocol that treats each transaction as an independent request that is unrelated to any previous request so that communications consists of independent pairs of request and response. A stateless protocol does not require the server to retain session information or status about each communications partner for the duration of multiple requests. Examples include Internet Protocol (IP) and HTTP.
 
 # [August 2016] Stateful Protocol
-In contrast to stateless protocols, requires keeping of the internal state of the server.
+In contrast to stateless protocols, requires keeping of the internal state of the server. FTP and Telnet/TCP are examples of stateful protocols. For example, Telnet is a stateful protocol as the client connects to a server, issues commands, then disconnects from the server. The server must maintain state to be able to associate the requests together and understand they come from the same client.
