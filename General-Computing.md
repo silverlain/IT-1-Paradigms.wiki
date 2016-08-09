@@ -21,3 +21,6 @@ A system where at any point in time the value of the outputs depends only on the
 
 # [August 2016] Stateful System
 A system where at any point in time the value of the outputs depends on the values of the inputs as well as that of an internal state, such that it behaves like a state machine with memory. That is, the same set of inputs can generate different outputs depending on previous inputs received by the system. A stateful system will require that multiple threads of execution access and update the internal state of the system in an exclusive way, hence there is a need for a serialization/synchronization point.
+
+# [August 2016] Stateless Protocol
+A communications protocol that treats each transaction as an independent request that is unrelated to any previous request so that communications consists of independent pairs of request and response. A stateless protocol does not require the server to retain session information or status about each communications partner for the duration of multiple requests.
