@@ -1,9 +1,6 @@
 # [August 2016] State
 A technical term for all the stored information, at a given point in time, to which a digital logic circuit or program has access. The output of a digital circuit or computer program at any time is completely determined by its current inputs and its state. More specifically, for a computer program which stores its data in variables represented as storage locations in the computer's memory, the contents of these memory locations at any given point in the program's execution is called the program's state.
 
-# [August 2016] Runtime Environment
-Refers to a set of core technologies that actually executes the code for an application. A virtual machine that runs on top of an actual machine and provides machine abstraction to allow programs to run is a form of runtime environment. Java JVM, Adobe Integrated Runtime (AIR), and .NET CLR are runtime environment examples that employ a specific byte code that runs on top of the OS and allows code to be portable without recompilation.
-
 # [August 2016] Stateless System
 A system where at any point in time the value of the outputs depends only on the values of the inputs after a certain processing time. A stateless system, if properly implemented, can be executed by multiple threads/tasks at the same time without any concurrency issues.
 
