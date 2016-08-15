@@ -1,1 +1,0 @@
-# [August 2016] Polymorphism
